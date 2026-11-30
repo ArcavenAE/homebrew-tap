@@ -5,9 +5,9 @@
 class Kos < Formula
   desc "Graph-based knowledge accumulation for designed systems"
   homepage "https://github.com/arcavenae/kos"
-  url "https://github.com/arcavenae/kos/releases/download/alpha-20261130-052922-15899ad/kos-darwin-arm64"
-  version "alpha-20261130-052922-15899ad"
-  sha256 "419f0d9de98cf0b6c7065c64a8fd599ae2ba4308b4b1fea38765bdc7042017fd"
+  url "https://github.com/arcavenae/kos/releases/download/alpha-20261130-062456-eee8f3f/kos-darwin-arm64"
+  version "alpha-20261130-062456-eee8f3f"
+  sha256 "091a0bda57dc13b4d5cfa62f0d068d1de84f1ff7697cfa831379675fc4a0e174"
   license "MIT"
 
   def install
