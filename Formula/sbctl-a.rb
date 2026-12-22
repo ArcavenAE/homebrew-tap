@@ -11,21 +11,21 @@
 class SbctlA < Formula
   desc "Operator CLI for switchboard (alpha channel, legion clone)"
   homepage "https://github.com/ArcavenAE/switchboard-blue"
-  version "alpha-20261117-152550-24f8083"
+  version "alpha-20261222-232016-16662a2"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261117-152550-24f8083/sbctl-a-darwin-arm64"
-    sha256 "22309a625f9662ba92ae1b612fd530f705ff4f7d9c4ec5346b19d994f571846d"
+    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261222-232016-16662a2/sbctl-a-darwin-arm64"
+    sha256 "e379123f881ef1367f439dd7268f8b75d613cf714283be5e4d7a7fc32c69d1e6"
   elsif OS.mac?
-    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261117-152550-24f8083/sbctl-a-darwin-amd64"
-    sha256 "cbcf7188a10861a6a9905b23f3abfa9a65d58abc7c8e6fc091a54dfaf90f3b61"
+    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261222-232016-16662a2/sbctl-a-darwin-amd64"
+    sha256 "1789bbc40d0df781872d712739943facff2bc8b1c1f35e7f604de22e7a787efd"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261117-152550-24f8083/sbctl-a-linux-arm64"
-    sha256 "c7ee0cec0ef2a4c94b6f90b493a714a255983e1ace759462bf112dec6cc32333"
+    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261222-232016-16662a2/sbctl-a-linux-arm64"
+    sha256 "e85b421ce93d91919010bcf6b9448e0b1d96da0ed921e6fb0167d7db87aa2a7e"
   elsif OS.linux?
-    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261117-152550-24f8083/sbctl-a-linux-amd64"
-    sha256 "aabbc01dc202ce449ee42e9da4158d84d0b24fde76d751b501807922452292c5"
+    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261222-232016-16662a2/sbctl-a-linux-amd64"
+    sha256 "10e42226a6b191a2dadf920ee2149662d714968c63f1b059138d177949fe0ad6"
   end
 
   def install
