@@ -1,21 +1,21 @@
 class Marvel < Formula
   desc "Agent orchestration control plane"
   homepage "https://github.com/ArcavenAE/marvel"
-  version "0.1.0-alpha.20261222.104949.5ebf1c3"
+  version "0.1.0-alpha.20261222.231940.12d8e61"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/marvel/releases/download/alpha-20261222-104949-5ebf1c3/marvel-darwin-arm64"
-    sha256 "80ea243e54176677edf3bc2c65a8538d20999f35add03e6fe9f13179568b9ebb"
+    url "https://github.com/ArcavenAE/marvel/releases/download/alpha-20261222-231940-12d8e61/marvel-darwin-arm64"
+    sha256 "68ed7adfa4ad2cb52a80879cb8cdb9cdf2deb11352e89ceb42a26b2745e04b04"
   elsif OS.mac?
-    url "https://github.com/ArcavenAE/marvel/releases/download/alpha-20261222-104949-5ebf1c3/marvel-darwin-amd64"
-    sha256 "3107a81035125d53eb2aa8ab243b20673ad3851024707fb2275ad988ea060770"
+    url "https://github.com/ArcavenAE/marvel/releases/download/alpha-20261222-231940-12d8e61/marvel-darwin-amd64"
+    sha256 "4a88a14b2a0e988b09c5a9a9c22655e6ac99d3830f3c4ce2bbd8fef7eef8ac3f"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/marvel/releases/download/alpha-20261222-104949-5ebf1c3/marvel-linux-arm64"
-    sha256 "35ed0b2df59043202cab0dec3bcc73bbbca8d9b8775fee9918964cf600b0baa6"
+    url "https://github.com/ArcavenAE/marvel/releases/download/alpha-20261222-231940-12d8e61/marvel-linux-arm64"
+    sha256 "4e5efb1883cce05603b45b9d7a69ef6f36076438493f53b3f695f953f7e9e420"
   elsif OS.linux?
-    url "https://github.com/ArcavenAE/marvel/releases/download/alpha-20261222-104949-5ebf1c3/marvel-linux-amd64"
-    sha256 "5cea09705c61a97ff27ecaaacae75105bc299e5560fbf2ddf42cecf06c476add"
+    url "https://github.com/ArcavenAE/marvel/releases/download/alpha-20261222-231940-12d8e61/marvel-linux-amd64"
+    sha256 "661b782dfcaa0640c30a5664a7fc2632b642dd5d98504f2d5a549732e63957f0"
   end
 
   def install
