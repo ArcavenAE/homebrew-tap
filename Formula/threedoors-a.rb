@@ -1,18 +1,18 @@
 class ThreedoorsA < Formula
   desc "TUI task manager — alpha channel (updated on every develop push)"
   homepage "https://github.com/arcavenae/ThreeDoors"
-  version "0.1.0-alpha.20261130.054612.3ce866e"
+  version "0.1.0-alpha.20261223.073630.27fb5eb"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/arcavenae/ThreeDoors/releases/download/alpha-20261130-054612-3ce866e/threedoors-a-darwin-arm64"
-    sha256 "c9dbbe25b6e3969fb7b060a085b2cd9b56e29f5eb501210b6b84a2cd87c93a25"
+    url "https://github.com/arcavenae/ThreeDoors/releases/download/alpha-20261223-073630-27fb5eb/threedoors-a-darwin-arm64"
+    sha256 "4fc10f4997e73b6fea23a962670746804fe7b3f7f04985488e9fa8c0a81fb098"
   elsif OS.mac?
-    url "https://github.com/arcavenae/ThreeDoors/releases/download/alpha-20261130-054612-3ce866e/threedoors-a-darwin-amd64"
-    sha256 "69394655a5b0d49cdef8438cd186ce17365a07ff55c47162ef0d86c697cb596a"
+    url "https://github.com/arcavenae/ThreeDoors/releases/download/alpha-20261223-073630-27fb5eb/threedoors-a-darwin-amd64"
+    sha256 "7167c9331bc58de2bc56631aafaafcba430436d5ce60d8ae9b4ea0c11010aae8"
   elsif OS.linux?
-    url "https://github.com/arcavenae/ThreeDoors/releases/download/alpha-20261130-054612-3ce866e/threedoors-a-linux-amd64"
-    sha256 "606e540bd78def53e386fb5c7bf24ef959296bd281f367daa65cefd6fa5229c5"
+    url "https://github.com/arcavenae/ThreeDoors/releases/download/alpha-20261223-073630-27fb5eb/threedoors-a-linux-amd64"
+    sha256 "485b54addb9e35042ff8b178f585f2b95f0e79d096740bcc52942159490341e2"
   end
 
   def install
