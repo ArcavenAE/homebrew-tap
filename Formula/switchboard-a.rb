@@ -7,21 +7,21 @@
 class SwitchboardA < Formula
   desc "Low-latency encrypted tmux session router (alpha channel, legion clone)"
   homepage "https://github.com/ArcavenAE/switchboard-blue"
-  version "alpha-20261222-232016-16662a2"
+  version "alpha-20261223-002617-adcebd2"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261222-232016-16662a2/switchboard-a-darwin-arm64"
-    sha256 "1d0676c6485609fc3ee1389dca113b6ddb4f3c2e4aee5f1c3140d65e9555045c"
+    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261223-002617-adcebd2/switchboard-a-darwin-arm64"
+    sha256 "fd08bb1839a7106acb75d91b84317166fbff093aa3a1bb2e16a73662654edb59"
   elsif OS.mac?
-    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261222-232016-16662a2/switchboard-a-darwin-amd64"
-    sha256 "bba9eee9b70a5acc1e49bbf15a75d15ff3ebcc44870d96c544682aa98d63e3fe"
+    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261223-002617-adcebd2/switchboard-a-darwin-amd64"
+    sha256 "844dd47a2ffaf05743ac54b4c42299ab9c5634a9d42ceec3a6f7a07aad4f1cb0"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261222-232016-16662a2/switchboard-a-linux-arm64"
-    sha256 "8765e45856f6fb5e922a0372f0b74a6a3dea77462b4e7a496e710d7603f62ee2"
+    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261223-002617-adcebd2/switchboard-a-linux-arm64"
+    sha256 "589a45741dffc8f5979c4823b8603785f148a6acc86fd2e0cf9b2bf56328be83"
   elsif OS.linux?
-    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261222-232016-16662a2/switchboard-a-linux-amd64"
-    sha256 "a42d119fbd79a1ebd6452ec1e11dae2bfe54b15065419a2964290deaeaadd911"
+    url "https://github.com/ArcavenAE/switchboard-blue/releases/download/alpha-20261223-002617-adcebd2/switchboard-a-linux-amd64"
+    sha256 "3e594abda50a8f51895dc76224d8f418d05e346f973343fef512639c9dda1f01"
   end
 
   def install
