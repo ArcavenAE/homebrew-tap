@@ -7,12 +7,12 @@
 class Stave < Formula
   desc "Unofficial CLI for the Wiz API (not affiliated with Wiz, Inc.)"
   homepage "https://github.com/ArcavenAE/stave"
-  version "alpha-20261227-105449-39775b5"
+  version "alpha-20261229-050225-302ce34"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/stave/releases/download/alpha-20261227-105449-39775b5/stave-darwin-arm64"
-    sha256 "8e45d57f3020bb3d8c31d40153f442746b806487918db29c0a206adbbb5937b5"
+    url "https://github.com/ArcavenAE/stave/releases/download/alpha-20261229-050225-302ce34/stave-darwin-arm64"
+    sha256 "b294e8a10ba0a738dcb29ceca469e923225bf72e0793509902ac8c244cfd748a"
   else
     odie "stave currently only supports macOS arm64. Build from source for other platforms."
   end
