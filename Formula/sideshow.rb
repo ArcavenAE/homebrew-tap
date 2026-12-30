@@ -1,18 +1,18 @@
 class Sideshow < Formula
   desc "Content pack manager for AI CLI tools"
   homepage "https://github.com/arcavenae/sideshow"
-  version "0.1.0-alpha.20261230.104434.38bd961"
+  version "0.1.0-alpha.20261230.164828.e0309a8"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/arcavenae/sideshow/releases/download/alpha-20261230-104434-38bd961/sideshow-darwin-arm64"
-    sha256 "af51bb6f22228d193bfed7548a9bfebf289fb4323e9a84fd33b34085c86c7d04"
+    url "https://github.com/arcavenae/sideshow/releases/download/alpha-20261230-164828-e0309a8/sideshow-darwin-arm64"
+    sha256 "222a114d65f2d3d7fd5efe44171b1f5bd039c6afd1ebd0e0f60074165250aa22"
   elsif OS.mac?
-    url "https://github.com/arcavenae/sideshow/releases/download/alpha-20261230-104434-38bd961/sideshow-darwin-amd64"
-    sha256 "ef6617b8436d2a0186d0563c0c71accd8290c75bcdacbbc8ca9072d7362d0cca"
+    url "https://github.com/arcavenae/sideshow/releases/download/alpha-20261230-164828-e0309a8/sideshow-darwin-amd64"
+    sha256 "8b9f5378c5bc7b6103b0b3c9ca9d90986860e3bce3310af5e55e755a4fdb38b6"
   elsif OS.linux?
-    url "https://github.com/arcavenae/sideshow/releases/download/alpha-20261230-104434-38bd961/sideshow-linux-amd64"
-    sha256 "7a3c0c99a0bcdb6a6250fbdd220fa883ee36ffdb20934c15bb3ae76d539a6a0b"
+    url "https://github.com/arcavenae/sideshow/releases/download/alpha-20261230-164828-e0309a8/sideshow-linux-amd64"
+    sha256 "dd43deb72ea25b6f4a14ba387c445d7c4b8134aa44951b6caefc9a05e32e550d"
   end
 
   def install
