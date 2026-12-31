@@ -8,12 +8,12 @@ class SidestepA < Formula
   # no leading article, must not start with the formula name, no trailing period.
   desc "Rust CLI for the StepSecurity API with local audit trail (alpha)"
   homepage "https://github.com/ArcavenAE/sidestep"
-  version "alpha-20261231-205835-1b6e936"
+  version "alpha-20261231-222917-5151d69"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/sidestep/releases/download/alpha-20261231-205835-1b6e936/sidestep-darwin-arm64"
-    sha256 "af3c5cf8fb06a172e5b06cef23591a0f365693934a95106e728bbaa3bac0589d"
+    url "https://github.com/ArcavenAE/sidestep/releases/download/alpha-20261231-222917-5151d69/sidestep-darwin-arm64"
+    sha256 "72a4b7171bb85db7f14c9d099da6bba38ec49b9328b935643d599fe73b4616ef"
   else
     odie "sidestep currently only supports macOS arm64. Build from source for other platforms."
   end
