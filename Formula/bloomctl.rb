@@ -7,12 +7,12 @@
 class Bloomctl < Formula
   desc "Spec-driven CLI for the iru (Kandji) Endpoint Management API"
   homepage "https://github.com/ArcavenAE/bloomctl"
-  version "alpha-20261231-215503-feec28c"
+  version "alpha-20270101-073725-9bd6609"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ArcavenAE/bloomctl/releases/download/alpha-20261231-215503-feec28c/bloomctl-darwin-arm64"
-    sha256 "e239b8b0b5520f0554e6e5805b6e3ef462517a93c4c026533a35176206f1aa6a"
+    url "https://github.com/ArcavenAE/bloomctl/releases/download/alpha-20270101-073725-9bd6609/bloomctl-darwin-arm64"
+    sha256 "d3f6e3251bec5f4fe9c49ade360a165e9803ee54cd0373673cb87b1fea3ff5e9"
   else
     odie "bloomctl currently only supports macOS arm64. Build from source for other platforms."
   end
